@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name ksd64a-dip-rescue)(type Legacy)(uri ${KIPRJMOD}/ksd64a-dip-rescue.lib)(options "")(descr ""))
+)

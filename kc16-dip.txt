@@ -1,0 +1,81 @@
+kc16-dip-r2
+r2: move DIP footprint to side to make sure will clear ZIF lever
+ERROR: enlarge DIP holes from DIP to header
+
+kc16-dip-r3
+FIXME: enlarge DIP holes from DIP to header
+TODO: diagnose. Lots of N/C pins. From drilling?
+
+
+
+
+Compatible EEPROM:
+AMD AM2864BE-255 x 8-Bit 255DC EEPROM
+AMD AM28C256
+    Big version
+Xicor X2864AM
+
+NSN 5962-01-248-0842
+https://www.nsnstocks.com/nsn/nsn-parts/5962012480842/
+https://www.parttarget.com/5962-01-248-0842_5962012480842_FSVS-370.html
+
+
+
+
+FSVS-370	
+
+
+question: which way is pin 1?
+maybe check the x-ray?
+could pin out my reader
+
+PKS703
+12.8V IN
+
+
+write all FF's so can just look for address info
+VCC: 4.6V
+
+
+D12+ on salea broken?
+Confirmed that address lines are behaving well
+Can I confirm D lines?
+
+
+A0
+    ok
+A1
+    ok
+DQ0
+    ok
+DQ1
+    ok
+WEn
+    ok
+OEn
+    ok
+CEn
+    ok
+
+big part is probably AM28C256
+
+
+
+
+
+castellations
+overall pad
+    0.08 width
+    0.05 deep
+castellation
+    0.04 wide
+    not at half diameter though
+    maybe 0.01 deep
+    actual 0.06?
+    happens to be default via size
+    
+
+
+
+KC16-64PCB
+
