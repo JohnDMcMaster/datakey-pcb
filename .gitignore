@@ -1,0 +1,15 @@
+# KiCad backups and caches
+*.bak
+*.bck
+*-bak
+fp-info-cache
+
+# Freerouting / Specctra export
+*.dsn
+*.ses
+
+# Extracted gerber dirs (the .zip is the archived copy)
+/*/*-dip-r*/
+
+# Editor backups
+*~
