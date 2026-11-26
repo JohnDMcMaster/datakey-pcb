@@ -3,6 +3,9 @@
 *.bck
 *-bak
 fp-info-cache
+*.kicad_prl
+*.lck
+.history/
 
 # Freerouting / Specctra export
 *.dsn

@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ksd64a-dip-cache") (type "Legacy") (uri "${KIPRJMOD}/ksd64a-dip-cache.lib") (options "") (descr "Legacy project cache library"))
+)
