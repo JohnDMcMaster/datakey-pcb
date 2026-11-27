@@ -12,7 +12,7 @@ fp-info-cache
 *.ses
 
 # Extracted gerber dirs (the .zip is the archived copy)
-/*/*-dip-r*/
+/*/*-r[0-9]*/
 
 # Editor backups
 *~
