@@ -1,0 +1,6 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "ksd64a-tssop") (type "KiCad") (uri "${KIPRJMOD}/ksd64a-tssop.kicad_sym") (options "") (descr "AT28C64B TSOP"))
+	(lib (name "ksd64a-dip-rescue") (type "Legacy") (uri "${KIPRJMOD}/ksd64a-dip-rescue.lib") (options "") (descr ""))
+	(lib (name "ksd64a-dip-cache") (type "Legacy") (uri "${KIPRJMOD}/ksd64a-dip-cache.lib") (options "") (descr "Legacy project cache library"))
+)
