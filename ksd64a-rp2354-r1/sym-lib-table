@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "datakey") (type "KiCad") (uri "${KIPRJMOD}/datakey.kicad_sym") (options "") (descr "Datakey connector"))
+	(lib (name "MCU_RaspberryPi") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/MCU_RaspberryPi.kicad_sym") (options "") (descr ""))
+	(lib (name "Regulator_Linear") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Regulator_Linear.kicad_sym") (options "") (descr ""))
+	(lib (name "Device") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym") (options "") (descr ""))
+	(lib (name "Connector") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym") (options "") (descr ""))
+	(lib (name "Jumper") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/Jumper.kicad_sym") (options "") (descr ""))
+	(lib (name "power") (type "KiCad") (uri "${KICAD10_SYMBOL_DIR}/power.kicad_sym") (options "") (descr ""))
+)
